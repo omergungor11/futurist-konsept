@@ -32,7 +32,9 @@ export default function SiteFooter() {
             <span>Athens, Greece</span>
           </div>
         </div>
-        <p className="site-footer__legal">© 2026 Futurist-IQ. All rights reserved.</p>
+        <p className="site-footer__legal">
+          © 2026 Futurist-IQ. All rights reserved. Concept rebuild by <a href="https://www.pitonstudios.com/en" target="_blank" rel="noopener">Piton</a>.
+        </p>
       </div>
     </footer>
   );
